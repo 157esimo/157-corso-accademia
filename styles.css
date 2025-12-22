@@ -636,7 +636,7 @@ main {
         
         .portrait-image {
             height: 240px;
-            max-width: 160px;
+            !--max-width: 160px;
         }
         
         .square-image {
@@ -693,7 +693,7 @@ main {
         
         .portrait-image {
             height: 250px;
-            max-width: 170px;
+            !--max-width: 170px;
         }
         
         .square-image {
@@ -767,7 +767,7 @@ main {
         
         .portrait-image {
             height: 260px;
-            max-width: 180px;
+            !--max-width: 180px;
         }
         
         .square-image {
@@ -842,7 +842,7 @@ main {
         
         .portrait-image {
             height: 270px;
-            max-width: 190px;
+            !--max-width: 190px;
         }
         
         .square-image {
@@ -917,7 +917,7 @@ main {
         
         .portrait-image {
             height: 300px;
-            max-width: 200px;
+            !--max-width: 200px;
         }
         
         .square-image {
