@@ -524,7 +524,7 @@ main {
     
     .portrait-image {
         height: 400px;
-        !--width: auto;
+        width: auto;
         max-width: 100%;
         object-fit: contain;
         margin: 0 auto;
@@ -544,6 +544,8 @@ main {
         width: auto;
         max-width: 100%;
         object-fit: contain;
+        margin: 0 auto;
+        display: block;
     }
     
     .video-container {
